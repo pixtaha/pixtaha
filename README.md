@@ -1,17 +1,6 @@
 <div align="center">
 
-<a href="https://www.linkedin.com/in/pixtaha/"><picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/hero-phone-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/hero-phone-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" width="100%" alt="Mahmoud Taha. One line runs through orders, stock, money and people.">
-</picture>
-<picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/linkedin-phone-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/linkedin-phone-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/linkedin-dark.svg">
-  <img src="assets/linkedin-light.svg" width="100%" alt="Follow me on LinkedIn">
-</picture></a>
+<a href="https://www.linkedin.com/in/pixtaha/"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/hero-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/hero-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Mahmoud Taha. One line runs through orders, stock, money and people."></picture><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/linkedin-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/linkedin-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/linkedin-dark.svg"><img src="assets/linkedin-light.svg" width="100%" alt="Follow me on LinkedIn"></picture></a>
 
 # I build the systems companies run on.
 
@@ -25,22 +14,14 @@ I design and build ERP and operations systems: orders, stock, money and people i
 
 <br>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/graph-dark.svg">
-  <img src="assets/graph-light.svg" width="100%" alt="My GitHub contributions rearranging themselves to spell I'm Taha, then Mahmoud Taha in Arabic.">
-</picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/graph-dark.svg"><img src="assets/graph-light.svg" width="100%" alt="My GitHub contributions rearranging themselves to spell I'm Taha, then Mahmoud Taha in Arabic."></picture>
 
 </div>
 
 <br>
 
 <a href="https://pixtaha.com/en/projects/fitness-line-gym-cafe">
-<picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/cafe-phone-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/cafe-phone-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/cafe-dark.svg">
-  <img src="assets/cafe-light.svg" width="100%" alt="Questions and mixed-up orders at a gym café turn into one ordering system, on the cashier tablet and the member phone.">
-</picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/cafe-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/cafe-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/cafe-dark.svg"><img src="assets/cafe-light.svg" width="100%" alt="Questions and mixed-up orders at a gym café turn into one ordering system, on the cashier tablet and the member phone."></picture>
 </a>
 
 **The system behind the café at Fitness Line Gym, UAE.** Members order from their phone, the team sees every order live, and the owner sees the day's numbers. I did the product, the design and the full-stack build.
