@@ -30,19 +30,37 @@ I design and build ERP and operations systems: orders, stock, money and people i
 
 <br>
 
+<a href="https://www.linkedin.com/in/pixtaha/">
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/law-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/law-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/law-dark.svg"><img src="assets/law-light.svg" width="100%" alt="A law firm's dashboard on the office monitor: treasury balance, monthly spending and the biggest expenses count up as it opens."></picture>
+</a>
+
+**An operations system for a law firm, Egypt.** Lawyers record what they spend, managers approve it, and the owner opens one screen: what is in the treasury, what went out, and what waits for a decision.
+
+<br>
+
 <div align="center">
 
 <a href="https://smart-teacher-demo.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/teacher-dark.svg"><img src="assets/teacher-light.svg" width="410" alt="Smart Teacher on a classroom display: 500+ students, one calm screen"></picture></a>
+<a href="https://www.linkedin.com/in/pixtaha/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/charity-dark.svg"><img src="assets/charity-light.svg" width="410" alt="Miftah El Kheir: a charity donation site on a phone. The key to good, one tap away."></picture></a>
 <a href="https://pixtaha.com/en/projects/catalog-studio"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/catalog-dark.svg"><img src="assets/catalog-light.svg" width="410" alt="Catalog Studio: a phone photo in, a ready product out"></picture></a>
 <a href="https://github.com/pixtaha/pixtaha-server-manager"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/server-dark.svg"><img src="assets/server-light.svg" width="410" alt="Server Manager on a tablet: every server I run, watched from one page"></picture></a>
-<a href="https://www.linkedin.com/in/pixtaha/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pilot-phone-dark.svg"><img src="assets/pilot-phone-light.svg" width="410" alt="PixPilot on a laptop: what do I do today, and why?"></picture></a>
 
 </div>
 
 - **[Smart Teacher](https://smart-teacher-demo.vercel.app)**: registration, attendance, exams and grades for teachers with big groups.
+- **Miftah El Kheir**: a donation site for a charity in Cairo, built for the phone first.
 - **[Catalog Studio](https://pixtaha.com/en/projects/catalog-studio)**: product photos, names and barcodes for a large stationery store in Cairo.
 - **[Server Manager](https://github.com/pixtaha/pixtaha-server-manager)**: servers, containers, certificates and alerts in one dashboard.
-- **PixPilot**: my own project manager. It ranks the day and says why. In development.
+
+<br>
+
+<a href="https://www.linkedin.com/in/pixtaha/">
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/pilot-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/pilot-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/pilot-dark.svg"><img src="assets/pilot-light.svg" width="100%" alt="PixPilot on a laptop: what do I do today, and why?"></picture>
+</a>
+
+**PixPilot, my own project manager.** It ranks the day and says why. In development.
+
+<br>
 
 The rooms are mockups. The screens are the real apps, with demo data.
 
